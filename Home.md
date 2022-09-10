@@ -26,14 +26,13 @@ Welcome to the Meetup-2.0 wiki!
 # Code Implementation:
      I was particularly proud of this code block because it required several conditional renderings which included if the user had joined any groups at all, owned the group (created it) or was a member of the group but not the 'host' or 'co-host'. Each of these conditions, when met caused different elements to show up. A user with NO GROUPS joined gets a message with a link to check out groups, a user who owns the group can EDIT and DELETE, if they do not own the group they can LEAVE the group. 
 
+
 `function MyGroups() {
     const dispatch = useDispatch();
     const history = useHistory();
 
     const myGroups = useSelector((state) => Object.values(state.groupState));
 
-    //might use the code below for later features
-    //const status = useSelector((state)  =>  state.membersState[`${currentUser.id}`].Membership.status);
 
     let element
        //if current user render logout button & ProfileButton component
